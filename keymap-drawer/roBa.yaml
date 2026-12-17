@@ -38,7 +38,7 @@ layers:
   - {t: LEFT CONTROL, h: Ctl+Sft+X}
   - Ctl+R
   - {t: ▽, type: trans}
-  - LEFT GUI
+  - LEFT CONTROL
   - '&layer3or4'
   - {t: '&to_layer_0 SPACE', h: symlayer}
   - BACKSPACE

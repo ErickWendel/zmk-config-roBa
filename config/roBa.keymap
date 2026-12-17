@@ -188,6 +188,7 @@
 
         // Home row mods: only keys on the opposite hand (or thumbs) trigger a hold,
         // so same-hand rolls always type letters.
+
         hml: home_row_mod_left {
             compatible = "zmk,behavior-hold-tap";
             label = "HOME_ROW_MOD_LEFT";
@@ -197,6 +198,7 @@
             quick-tap-ms = <175>;
             require-prior-idle-ms = <150>;
             bindings = <&kp>, <&kp>;
+
             hold-trigger-key-positions = <5 6 7 8 9 16 17 18 19 20 21 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42>;
             hold-trigger-on-release;
         };
@@ -210,6 +212,7 @@
             quick-tap-ms = <175>;
             require-prior-idle-ms = <150>;
             bindings = <&kp>, <&kp>;
+
             hold-trigger-key-positions = <0 1 2 3 4 10 11 12 13 14 15 22 23 24 25 26 27 34 35 36 37 38 39 40 41 42>;
             hold-trigger-on-release;
         };
@@ -220,10 +223,10 @@
 
         default_layer {
             bindings = <
-&kp Q                       &kp W      &kp E   &kp R         &kp T                                                  &kp Y        &kp U  &kp I      &kp O    &kp P
-&kp A                       &hml LGUI S  &hml LALT D  &hml LCTRL F  &kp G       &kp RC(SLASH)               &kp MINUS      &kp H        &hmr RCTRL J  &hmr RALT K  &hmr RGUI L  &kp SQT
-&mt LEFT_SHIFT Z            &kp X         &kp C        &kp V        &kp B       &kp COLON                   &kp SEMICOLON  &kp N        &kp M        &kp COMMA    &kp DOT       &mt RSHFT SLASH
-&mt LC(LS(X)) LEFT_CONTROL  &kp LC(R)  &trans  &kp LEFT_GUI  &layer3or4  &lt_to_layer_0 2 SPACE      &kp BACKSPACE  &lt 1 ENTER                             &mo 4
+&kp Q                       &kp W        &kp E        &kp R             &kp T                                                  &kp Y        &kp U         &kp I        &kp O        &kp P
+&kp A                       &hml LGUI S  &hml LALT D  &hml LCTRL F      &kp G       &kp RC(SLASH)               &kp MINUS      &kp H        &hmr RCTRL J  &hmr RALT K  &hmr RGUI L  &kp SQT
+&mt LEFT_SHIFT Z            &kp X        &kp C        &kp V             &kp B       &kp COLON                   &kp SEMICOLON  &kp N        &kp M         &kp COMMA    &kp DOT      &mt RSHFT SLASH
+&mt LC(LS(X)) LEFT_CONTROL  &kp LC(R)    &trans       &kp LEFT_CONTROL  &layer3or4  &lt_to_layer_0 2 SPACE      &kp BACKSPACE  &lt 1 ENTER                                          &mo 4
             >;
 
             sensor-bindings = <&inc_dec_kp PG_UP PAGE_DOWN>;
@@ -231,10 +234,10 @@
 
         numlayer {
             bindings = <
-&kp LBKT      &kp N7  &kp N8  &kp N9      &kp RBKT                                         &kp K_MUTE  &kp LC(MINUS)  &kp C_VOL_DN  &kp C_VOL_UP  &kp LC(EQUAL)
-&kp LS(PLUS)  &kp N4  &kp N5  &kp N6      &kp EQUAL  &kp LG(LC(E))      &kp LC(GRAVE)  &kp LC(B)   &kp LC(LS(P))  &kp LG(J)       &trans        &trans
-&kp LS(STAR)  &kp N1  &kp N2  &kp N3      &kp BSLH   &trans                 &kp LC(C)      &kp LC(L)   &kp LC(BSLH)   &trans        &trans        &trans
-&trans        &trans  &trans  &kp PERIOD  &kp N0     &kp MINUS              &trans         &trans                                                 &trans
+&kp LBKT      &kp N7  &kp N8  &kp N9      &kp RBKT                                     &kp K_MUTE  &kp LC(MINUS)  &kp C_VOL_DN  &kp C_VOL_UP  &kp LC(EQUAL)
+&kp LS(PLUS)  &kp N4  &kp N5  &kp N6      &kp EQUAL  &kp LG(LC(E))      &kp LC(GRAVE)  &kp LC(B)   &kp LC(LS(P))  &kp LG(J)     &trans        &trans
+&kp LS(STAR)  &kp N1  &kp N2  &kp N3      &kp BSLH   &trans             &kp LC(C)      &kp LC(L)   &kp LC(BSLH)   &trans        &trans        &trans
+&trans        &trans  &trans  &kp PERIOD  &kp N0     &kp MINUS          &trans         &trans                                                 &trans
             >;
         };
 
@@ -249,10 +252,10 @@
 
         navlayer {
             bindings = <
-&kp ESCAPE    &kp LS(LA(TAB))  &kp LC(LS(TAB))     &kp LC(TAB)       &kp LA(TAB)                          &kp LC(Z)   &kp LG(C)  &kp LG(V)  &kp LC(Z)  &kp LC(LS(Z))
-&kp LEFT_GUI  &kp LEFT_ALT       &kp LEFT_SHIFT      &kp LEFT_CONTROL  &kp LEFT_ALT   &trans      &trans      &kp LEFT    &kp DOWN   &kp UP     &kp RIGHT  &trans
-&trans        &trans             &kp LG(W)  &kp LG(LA(SPACE))     &trans         &trans      &trans      &kp LC(HOME)  &kp PG_DN  &kp PG_UP  &kp END    &trans
-&trans        &trans             &trans              &trans            &trans         &trans      &kp DELETE  &trans                                       &trans
+&kp ESCAPE    &kp LS(LA(TAB))  &kp LC(LS(TAB))  &kp LC(TAB)        &kp LA(TAB)                           &kp LC(Z)     &kp LG(C)  &kp LG(V)  &kp LC(Z)  &kp LC(LS(Z))
+&kp LEFT_GUI  &kp LEFT_ALT     &kp LEFT_SHIFT   &kp LEFT_CONTROL   &kp LEFT_ALT  &trans      &trans      &kp LEFT      &kp DOWN   &kp UP     &kp RIGHT  &trans
+&trans        &trans           &kp LG(W)        &kp LG(LA(SPACE))  &trans        &trans      &trans      &kp LC(HOME)  &kp PG_DN  &kp PG_UP  &kp END    &trans
+&trans        &trans           &trans           &trans             &trans        &trans      &kp DELETE  &trans                                         &trans
             >;
 
             sensor-bindings = <&inc_dec_kp LC(PAGE_UP) LC(PAGE_DOWN)>;
@@ -260,19 +263,19 @@
 
         funlayer {
             bindings = <
-&kp F12      &kp F12  &kp F7  &kp F8  &kp F9                                         &bt BT_SEL 0   &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4
-&kp F11      &kp F11  &kp F4  &kp F5  &kp F6  &kp PSCRN                 &trans       &trans         &trans        &trans        &trans        &bt BT_CLR_ALL
+&kp F12      &kp F12  &kp F7  &kp F8  &kp F9                                  &bt BT_SEL 0   &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4
+&kp F11      &kp F11  &kp F4  &kp F5  &kp F6  &kp PSCRN          &trans       &trans         &trans        &trans        &trans        &bt BT_CLR_ALL
 &bt BT_CLR   &kp F10  &kp F1  &kp F2  &kp F3  &kp LG(LC(C))      &bootloader  &trans         &trans        &trans        &trans        &bt BT_CLR
-&bootloader  &trans   &trans  &trans  &trans  &trans                    &trans       &kp LG(LC(L))                                            &trans
+&bootloader  &trans   &trans  &trans  &trans  &trans             &trans       &kp LG(LC(L))                                            &trans
             >;
         };
 
         MOUSE {
             bindings = <
-&trans  &trans  &trans  &trans  &trans                      &trans                &kp LG(LS(TAB))       &kp LG(LC(TAB))     &kp LG(TAB)    &trans
-&trans  &trans  &trans  &trans  &trans  &trans      &trans  &kp LG(LC(C))         &mkp MB1              &mkp MB3            &mkp MB2       &trans
-&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans                &kp PSCRN             &kp LA(LEFT_ARROW)  &kp LA(RIGHT)  &trans
-&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans                                                                         &trans
+&trans  &trans  &trans  &trans  &trans                      &trans         &kp LG(LS(TAB))  &kp LG(LC(TAB))     &kp LG(TAB)    &trans
+&trans  &trans  &trans  &trans  &trans  &trans      &trans  &kp LG(LC(C))  &mkp MB1         &mkp MB3            &mkp MB2       &trans
+&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans         &kp PSCRN        &kp LA(LEFT_ARROW)  &kp LA(RIGHT)  &trans
+&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans                                                             &trans
             >;
         };
 
