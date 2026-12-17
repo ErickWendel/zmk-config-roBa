@@ -254,7 +254,7 @@
             bindings = <
 &kp ESCAPE    &kp LS(LA(TAB))  &kp LC(LS(TAB))  &kp LC(TAB)        &kp LA(TAB)                           &kp LC(Z)     &kp LG(C)  &kp LG(V)  &kp LC(Z)  &kp LC(LS(Z))
 &kp LEFT_GUI  &kp LEFT_ALT     &kp LEFT_SHIFT   &kp LEFT_CONTROL   &kp LEFT_ALT  &trans      &trans      &kp LEFT      &kp DOWN   &kp UP     &kp RIGHT  &trans
-&trans        &trans           &kp LG(W)        &kp LG(LA(SPACE))  &trans        &trans      &trans      &kp LC(HOME)  &kp PG_DN  &kp PG_UP  &kp END    &trans
+&trans        &trans           &kp LG(W)        &kp LG(SPACE)        &trans        &trans      &trans      &kp LC(HOME)  &kp PG_DN  &kp PG_UP  &kp END    &trans
 &trans        &trans           &trans           &trans             &trans        &trans      &kp DELETE  &trans                                         &trans
             >;
 
