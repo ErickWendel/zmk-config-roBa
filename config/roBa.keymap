@@ -224,7 +224,7 @@
         default_layer {
             bindings = <
 &kp Q                       &kp W        &kp E        &kp R             &kp T                                                  &kp Y        &kp U         &kp I        &kp O        &kp P
-&kp A                       &hml LGUI S  &hml LALT D  &hml LCTRL F      &kp G       &kp RC(SLASH)               &kp MINUS      &kp H        &hmr RCTRL J  &hmr RALT K  &hmr RGUI L  &kp SQT
+&kp A                       &hml LCTRL S  &hml LALT D  &hml LGUI F      &kp G       &kp RC(SLASH)               &kp MINUS      &kp H        &hmr RGUI J  &hmr RALT K  &hmr RCTRL L  &kp SQT
 &mt LEFT_SHIFT Z            &kp X        &kp C        &kp V             &kp B       &kp COLON                   &kp SEMICOLON  &kp N        &kp M         &kp COMMA    &kp DOT      &mt RSHFT SLASH
 &mt LC(LS(X)) LEFT_CONTROL  &kp LC(R)    &trans       &kp LEFT_CONTROL  &layer3or4  &lt_to_layer_0 2 SPACE      &kp BACKSPACE  &lt 1 ENTER                                          &mo 4
             >;
@@ -274,7 +274,7 @@
             bindings = <
 &trans  &trans  &trans  &trans  &trans                      &trans         &kp LG(LS(TAB))  &kp LG(LC(TAB))     &kp LG(TAB)    &trans
 &trans  &trans  &trans  &trans  &trans  &trans      &trans  &kp LG(LC(C))  &mkp MB1         &mkp MB3            &mkp MB2       &trans
-&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans         &kp PSCRN        &kp LA(LEFT_ARROW)  &kp LA(RIGHT)  &trans
+&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans         &kp PSCRN        &kp LG(MINUS)       &kp LG(EQUAL)  &trans
 &trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans                                                             &trans
             >;
         };
